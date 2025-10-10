@@ -56,7 +56,7 @@ This GitHub organization hosts open-source code, schematics, and resources made 
 
 - 🔐 Focused on cybersecurity and infrastructure management (Linux servers, audits)  
 - 📈 Co-founder and technical lead at **[Lynt.cz](https://lynt.cz)**, a performance marketing and technical consulting agency  
-- 🌐 Active in the WordPress community — [speaker](https://wordpress.tv/speakers/vladimir-smitka/) at multiple WordCamps (including [*WordPress through the bad guys’ glassed*](https://wordpress.tv/2019/12/30/vladimir-smitka-wordpress-through-the-bad-guys-glassed/)) and organizer of Czech WordPress events  
+- 🌐 Active in the WordPress community — [speaker](https://wordpress.tv/speakers/vladimir-smitka/) at multiple WordCamps (including [*WordPress through the bad guys’ glasses*](https://wordpress.tv/2019/12/30/vladimir-smitka-wordpress-through-the-bad-guys-glassed/)) and organizer of Czech WordPress events  
 - 🛠 Educator through MakerClassCZ, building and sharing hands-on electronics content  
 
 ---
