@@ -1,4 +1,7 @@
-# 👋 MakerClassCZ – Learn, Build, Create!
+
+# <img width="1280" height="320" alt="makerclass-hero" src="https://github.com/user-attachments/assets/fc77dae0-847d-461b-92b2-f7e1894a7139" />
+
+👋 MakerClassCZ – Learn, Build, Create!
 
 Welcome to the GitHub profile of **MakerClassCZ** — a Czech initiative by [**Vladimír Smitka**](https://smitka.me), focused on hands-on electronics, microcontrollers, and maker projects.
 
