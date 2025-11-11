@@ -40,6 +40,7 @@ This GitHub organization hosts open-source code, schematics, and resources made 
 | Project | Description |
 |----------|--------------|
 | [**elektro101**](https://github.com/MakerClassCZ/elektro101) | Example circuits and code from the *Electrotechnics 101* workshop. |
+| [**MakerClass Macropad QMK**](https://github.com/MakerClassCZ/macropad1-vial-qmk) | QMK firmware port with VIAL support for a custom 6-key MakerClass courses macropad. |
 | [**CircuitPython Uploader**](https://github.com/MakerClassCZ/circuitpython-uploader) | VS Code extension for CircuitPython development with auto-upload and library management. |
 | [**Picopad**](https://github.com/pajenicko/Picopad) | CircuitPython examples and libraries for the **PicoPad** handheld (RP2040). |
 | [**MakerBadge_Zivyobraz**](https://github.com/MakerClassCZ/MakerBadge_Zivyobraz) | CircuitPython firmware for the e-ink **Maker Badge** (ESP32-S2) with dynamic content via “Živý obraz”. |
