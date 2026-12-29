@@ -34,9 +34,10 @@ No hardware and no install needed — the whole engine runs as WebAssembly in th
 |---|---|
 | [**picogame**](https://github.com/MakerClassCZ/picogame) | The public collection — finished games, demos, feature examples, three guided tutorials, the desktop simulator and the asset tools. **Start here.** |
 | [**picogame-libs**](https://github.com/MakerClassCZ/picogame-libs) | The `picogame_*` helper modules (input, scene, UI, audio, synth, tiles…), installable with `circup`. |
-| [**circuitpython**](https://github.com/MakerClassCZ/circuitpython) | The CircuitPython fork carrying the native C engine module. |
+| [**circuitpython**](https://github.com/MakerClassCZ/circuitpython) | The CircuitPython fork where the engine is developed. The engine itself is already part of CircuitPython. |
 | [**picogui**](https://github.com/MakerClassCZ/picogui) | Backend-neutral widget & screen toolkit for config apps — rgb / mono / framebuffer / picogame backends. |
 | [**picogame-stage**](https://github.com/MakerClassCZ/picogame-stage) | Compatibility layer for running `stage` / `ugame` games on picogame. |
+| [**picostellar**](https://github.com/MakerClassCZ/picostellar) | A planetarium with 8,400 stars, constellations, the Sun, the Moon and planets for any place and time. |
 | [**MoonMiner-picogame**](https://github.com/MakerClassCZ/MoonMiner-picogame) | A full third-party game ported to the engine, annotated as a worked example. |
 
 <details>
@@ -82,6 +83,9 @@ Experimental and unofficial, not made or supported by Infineon or Raspberry Pi.
 
 | Repository | What it is |
 |---|---|
+| [**cp-desktop-lab**](https://github.com/MakerClassCZ/cp-desktop-lab) | Run CircuitPython code on Windows, macOS and Linux, with virtual or real hardware. Unofficial. |
+| [**cp-devagent**](https://github.com/MakerClassCZ/cp-devagent) | Your CircuitPython boards over HTTP: drive, serial console, debug probe and screen capture. |
+| [**circsnug**](https://github.com/MakerClassCZ/circsnug) | Shows where the bytes of a CircuitPython build go and what could shrink. |
 | [**circuitpython-filesystem**](https://github.com/MakerClassCZ/circuitpython-filesystem) | Filesystem access over the serial REPL, for CircuitPython / MicroPython boards **without native USB**. |
 | [**circuitpython-uploader**](https://github.com/MakerClassCZ/circuitpython-uploader) | VS Code extension for CircuitPython — auto-upload on save and library management. |
 | [**MakerBadge_Zivyobraz**](https://github.com/MakerClassCZ/MakerBadge_Zivyobraz) | CircuitPython firmware for the e-ink **Maker Badge** (ESP32-S2), with dynamic content from *Živý obraz*. |
