@@ -38,6 +38,7 @@ No hardware and no install needed — the whole engine runs as WebAssembly in th
 | [**picogui**](https://github.com/MakerClassCZ/picogui) | Backend-neutral widget & screen toolkit for config apps — rgb / mono / framebuffer / picogame backends. |
 | [**picogame-stage**](https://github.com/MakerClassCZ/picogame-stage) | Compatibility layer for running `stage` / `ugame` games on picogame. |
 | [**picostellar**](https://github.com/MakerClassCZ/picostellar) | A planetarium with 8,400 stars, constellations, the Sun, the Moon and planets for any place and time. |
+| [**picoshow**](https://github.com/MakerClassCZ/picoshow) | Presentations and rotating dashboards on a microcontroller, with swappable themes. |
 | [**MoonMiner-picogame**](https://github.com/MakerClassCZ/MoonMiner-picogame) | A full third-party game ported to the engine, annotated as a worked example. |
 
 <details>
