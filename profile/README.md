@@ -4,7 +4,8 @@
 
 Hands-on electronics and microcontroller courses from the Czech Republic, run by
 [**Vladimír Smitka**](https://smitka.me) — and everything open source that comes out of them:
-firmware, tools, teaching material, and a game engine that grew out of a workshop.
+firmware, tools, teaching material, a game engine that grew out of a workshop, and an SDK for
+the Wi-Fi chip of the Raspberry Pi Pico W.
 
 > 🇨🇿 **MakerClass** jsou praktické kurzy elektrotechniky a programování mikrokontrolérů — od
 > prvního rezistoru po hotový výrobek. Materiály, příklady a přehled kurzů pro **RP2040**,
@@ -52,6 +53,28 @@ into the render strips and costs **zero buffer RAM** · runtime sprite rotation 
 particles, camera shake, palette fades, tweens · text drawn in C into any surface.
 
 </details>
+
+---
+
+## cyw43-fun — your own programs in the Pico W's Wi-Fi chip
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MakerClassCZ/cyw43-fun/main/docs/img/picopad.png" width="80%" alt="Menu, spectrum, Thread and SDR screens of the PicoPad app" />
+</p>
+
+The Wi-Fi chip of the Raspberry Pi Pico W and Pico 2 W has three processors of its own and a
+2.4 GHz radio. **[cyw43-fun](https://github.com/MakerClassCZ/cyw43-fun)** is a small SDK that runs your code
+on them, on an unmodified board:
+
+- **Thread, Zigbee and Matter** devices, and a live sniffer for Wireshark
+- **SDR receiver** for SDR++ and GNU Radio
+- **Motion detection** from the signal of your Wi-Fi access point
+- **ESP-NOW** and a WPA2 client without the vendor firmware
+- **Extra RAM and CPU time**, also while Wi-Fi is running
+
+### ⬇ [Ready-made UF2 files](https://github.com/MakerClassCZ/cyw43-fun/releases/latest) &nbsp;·&nbsp; 📖 [Documentation & examples](https://github.com/MakerClassCZ/cyw43-fun#readme)
+
+Experimental and unofficial, not made or supported by Infineon or Raspberry Pi.
 
 ---
 
